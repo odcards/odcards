@@ -1,0 +1,9 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;background:#0b0c10;color:#e9eef7}
+.header{background:#0f1420;border-bottom:1px solid #1f2a3d}.container{max-width:1100px;margin:0 auto;padding:16px}
+.note{color:#aab3c5}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:12px}
+.card{background:#121722;border:1px solid #273149;border-radius:12px;overflow:hidden}
+.card img{width:100%;height:180px;object-fit:cover}
+.card .meta{padding:10px}.price{display:inline-block;padding:4px 8px;border:1px solid #2b3855;border-radius:999px;color:#d8e7ff;background:#0d1930}
+#error{white-space:pre-wrap}#controls{display:flex;gap:8px;align-items:center;margin-top:8px}
+button{background:#4da3ff;color:#04111c;border:0;border-radius:8px;padding:8px 10px;font-weight:700;cursor:pointer}
+.footer{padding:24px 0;text-align:center;color:#aab3c5;border-top:1px solid #1f2a3d;margin-top:24px}

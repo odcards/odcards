@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OD Cards — Live eBay Listings</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header"><div class="container"><h1>OD Cards — Live eBay Listings</h1></div></header>
+  <main class="container">
+    <p class="note">Auto‑pulls from your eBay store via the Browse API.</p>
+    <div id="controls">
+      <button id="prev">Prev</button>
+      <span id="page">Page 1</span>
+      <button id="next">Next</button>
+    </div>
+    <div id="grid" class="grid"></div>
+    <pre id="error" class="error"></pre>
+  </main>
+  <footer class="footer"><span id="y"></span> © OD Cards</footer>
+  <script src="script.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
